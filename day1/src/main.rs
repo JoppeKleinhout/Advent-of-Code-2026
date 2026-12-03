@@ -19,11 +19,6 @@ impl Default for MaxCount {
     }
 }
 
-enum Criterium {
-    Least,
-    Max
-}
-
 fn main() {
 
     let (count, top_3)= find_max_occurances::<2048, 3>(INPUT);
@@ -98,7 +93,7 @@ fn find_least_occurances<const V: usize, const C: usize>(count: [u16; V]) -> [Ma
 
     let least_occurances = count.iter()
          .enumerate()
-         .filter(|(idx, idx_count)| **idx_count > 0)
+         .filter(|(_, idx_count)| **idx_count > 0)
          .fold([MaxCount::default();C], |mut least_x, (idx, idx_count)| {
             let occurance_found = least_counts.iter().any(|count| count == idx_count);
 
