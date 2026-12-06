@@ -1,7 +1,6 @@
 use std::fs::File;
 use std::io::{self,BufRead};
 use std::path::Path;
-use std::usize;
 // use std::fmt::Display;
 
 const INPUT: &str = "src/input.txt";

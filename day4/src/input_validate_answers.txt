@@ -1,0 +1,6 @@
+rgb,3
+vrv,2
+ovyvo,5
+bvbg,4
+b,1
+*,1
